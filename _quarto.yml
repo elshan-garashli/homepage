@@ -4,6 +4,8 @@ project:
   resources:
     - CNAME
     - assets/cv_elshan_garashli_unigraz.pdf
+    - assets/papers/*.pdf
+    - jmp_slides.pdf
 
 website:
   title: "Elshan Garashli"

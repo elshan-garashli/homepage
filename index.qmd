@@ -29,6 +29,11 @@ My paper with [Jan-Henrik Steg](https://pub.uni-bielefeld.de/person/182054), [Mi
 <summary>Abstract</summary>
 <p>Equilibria of cheap-talk games in which the sender has state-independent preferences are generally not robust to introducing slight dependence on the state. Some equilibria, however, can be approximated by robust equilibria of nearby cheap-talk games with slightly state-dependent sender preferences. We characterize these equilibria for all games with binary state space and show that, in particular, the maximal equilibrium payoff for the sender can always be robustly approximated in this sense.</p>
 </details>
+
+::: {.paper-links}
+[PDF](assets/papers/robust-equilibria.pdf "Working paper, March 2024"){target="_blank" rel="noopener" aria-label="PDF: Robust Equilibria (March 2024 working paper)"}
+[Published version](https://doi.org/10.1016/j.geb.2026.104076){target="_blank" rel="noopener" aria-label="Published version of Robust Equilibria in Games and Economic Behavior"}
+:::
 :::
 
 ::: {.news-card}
@@ -46,6 +51,11 @@ My job market paper is now online.
 <summary>Abstract</summary>
 <p>Multiple experts often observe information that is nearly, but not exactly, common. We study a multi-sender cheap talk model with an ε-mixture prior that varies correlation while holding marginals fixed. Correlation determines which message profiles are governed by Bayes' rule. Full revelation can be supported at perfect correlation, but any independent component rules it out. This is not a collapse of communication. Informative equilibria still exist with almost common information and can be partitional or nonpartitional. With similar information, partitional equilibria survive only on a strict subset of their perfect-correlation bias region, while nonpartitional equilibria remain feasible throughout their perfect-correlation bias region.</p>
 </details>
+
+::: {.paper-links}
+[PDF](assets/papers/multi-sender-cheap-talk.pdf){target="_blank" rel="noopener" aria-label="PDF: Multi-sender cheap talk with almost common information"}
+[Slides](jmp_slides.pdf){target="_blank" rel="noopener" aria-label="Slides: Multi-sender cheap talk with almost common information"}
+:::
 :::
 
 ::: {.news-card .news-card-new}
@@ -63,6 +73,10 @@ My new paper is now online.
 <summary>Abstract</summary>
 <p>Decision makers rely on experts who observe part of the information relevant to a choice. We study communication when an expert observes one component of a decision target but her observation also predicts a missing component. This indirect information can sustain communication despite conflicts of interest. The largest conflict consistent with informative communication depends on what extreme observations imply about the missing component, not on correlation alone. When this prediction is linear, higher correlation permits finer communication and raises the value of listening relative to no information. Yet this need not improve welfare because the decision itself becomes more difficult.</p>
 </details>
+
+::: {.paper-links}
+[PDF](assets/papers/partial-expertise.pdf){target="_blank" rel="noopener" aria-label="PDF: Strategic Communication with Partial Expertise"}
+:::
 :::
 :::
 
