@@ -5,6 +5,7 @@ project:
     - CNAME
     - assets/cv_elshan_garashli_unigraz.pdf
     - assets/papers/*.pdf
+    - geb_publication.pdf
     - jmp_slides.pdf
 
 website:

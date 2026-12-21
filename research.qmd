@@ -21,7 +21,7 @@ With [Jan-Henrik Steg](https://pub.uni-bielefeld.de/person/182054), [Michael Gre
 </details>
 
 ::: {.paper-links}
-[PDF](assets/papers/robust-equilibria.pdf "Working paper, March 2024"){target="_blank" rel="noopener" aria-label="PDF: Robust Equilibria (March 2024 working paper)"}
+[PDF](geb_publication.pdf){target="_blank" rel="noopener" aria-label="PDF: Robust Equilibria in Cheap-Talk Games with Fairly Transparent Motives"}
 [Published version](https://doi.org/10.1016/j.geb.2026.104076){target="_blank" rel="noopener" aria-label="Published version of Robust Equilibria in Games and Economic Behavior"}
 :::
 :::
