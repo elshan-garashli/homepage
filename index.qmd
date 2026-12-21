@@ -38,14 +38,10 @@ My paper with [Jan-Henrik Steg](https://pub.uni-bielefeld.de/person/182054), [Mi
 
 ::: {.news-card}
 ::: {.news-meta}
-[Job Market Paper]{.news-badge .news-badge-jmp} [Now online]{.news-venue}
+[Job Market Paper]{.news-badge .news-badge-jmp}
 :::
 
 #### [Multi-sender cheap talk with almost common information](https://ideas.repec.org/p/grz/wpaper/2026-22.html)
-
-::: {.news-copy}
-My job market paper is now online.
-:::
 
 <details class="news-abstract">
 <summary>Abstract</summary>
@@ -60,14 +56,10 @@ My job market paper is now online.
 
 ::: {.news-card .news-card-new}
 ::: {.news-meta}
-[New Paper]{.news-badge .news-badge-new} [Now online]{.news-venue}
+[New Paper]{.news-badge .news-badge-new}
 :::
 
 #### [Strategic Communication with Partial Expertise](https://ideas.repec.org/p/grz/wpaper/2026-23.html)
-
-::: {.news-copy}
-My new paper is now online.
-:::
 
 <details class="news-abstract">
 <summary>Abstract</summary>
